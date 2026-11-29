@@ -44,7 +44,24 @@ Baseado em **FastAPI**, **SQLAlchemy** e extensões geoespaciais (SpatiaLite ou 
 
    * SQLite/SpatiaLite: arquivo em `data/terra_data.sqlite`
    * Postgres/PostGIS: configure `DATABASE_TYPE=postgres` e `postgres_dsn` no `.env`
-5. **Carregamento de CSV** (opcional): use `load_into_postgis.py` ou seu próprio método para popular o banco.
+5. **Carregamento de CSV**: `python importer_all.py` carrega os CSVs da pasta `DATASETS_DIR`
+   (`datasets/` por padrão). Só os CSVs públicos (municípios, regiões e assentamentos) estão
+   no git; a malha fundiária identifica proprietários e fica com a coordenação. Sem ela, gere
+   dados sintéticos, com lotes e nomes fictícios dentro dos limites reais dos municípios:
+
+   ```bash
+   python scripts/gerar_dados_sinteticos.py --saida datasets_sinteticos   # cerca de 10 s
+   DATASETS_DIR=datasets_sinteticos python importer_all.py
+   ```
+
+   Quando o IDACE entregar uma exportação da GeoAPI em CSV, gere a malha nova com
+   `python scripts/converter_csv_geoapi.py CAMINHO/geoapi_DDMMAAAA.csv` (cerca de 30 s). O ideal
+   é a exportação da consulta do webservice, que traz a poligonal (`geometry_31984`); numa
+   planilha sem poligonal, ela vem da malha anterior, pela chave do lote (`lote_id` e município).
+   A malha anterior fica guardada como `malha_fundiaria_ceara.csv.old`. Nomes de pessoas físicas
+   viram pseudônimos, um por CPF (sem CPF válido, um por nome), para o Gini agrupar os lotes de
+   cada pessoa sem juntar homônimos. CPF e CNPJ não vão para a malha, e os lotes sem poligonal
+   vão para `para_averiguacao/`.
 
 ---
 
@@ -59,7 +76,7 @@ Centralizada em `config/settings.py` ou via `.env`:
 | `postgres_dsn`           | DSN de conexão PostgreSQL (URL)           |
 | `TABLE_DADOS_FUNDIARIOS` | Nome da tabela de dados fundiários        |
 | `TABLE_GEOM_MUNICIPIOS`  | Nome da tabela de geometria de municípios |
-| `CSV_INPUT_PATH`         | Pasta ou arquivo CSV de origem (se usado) |
+| `DATASETS_DIR`           | Pasta dos CSVs do `importer_all.py`       |
 
 ---
 
