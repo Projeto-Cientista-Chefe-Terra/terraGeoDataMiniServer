@@ -138,7 +138,7 @@ def should_import_data(table_name, hours=48):
 def import_assentamentos():
     """Importa dados de assentamentos do Ceará"""
     TABLE_NAME = settings.TABLE_DADOS_ASSENTAMENTOS
-    CSV_PATH = os.path.join('datasets', 'assentamentos_ceara.csv')
+    CSV_PATH = os.path.join(settings.DATASETS_DIR, 'assentamentos_ceara.csv')
     
     if not should_import_data(TABLE_NAME):
         return {"status": "skipped", "reason": "Dados recentes existem"}
@@ -449,7 +449,7 @@ def import_assentamentos():
 def import_municipios():
     """Importa dados de municípios do Ceará"""
     TABLE_NAME = settings.TABLE_GEOM_MUNICIPIOS
-    CSV_PATH = os.path.join('datasets', 'municipios_ceara.csv')
+    CSV_PATH = os.path.join(settings.DATASETS_DIR, 'municipios_ceara.csv')
     SRID = getattr(settings, "GEOM_MUNICIPIOS_SRID", 4326)  # Alterado para 4326
     
     if not should_import_data(TABLE_NAME):
@@ -606,7 +606,7 @@ def import_municipios():
 def import_regioes_adm():
     """Importa dados de regiões administrativas e municípios"""
     TABLE_NAME = settings.TABLE_RA_MUNICIPIOS_MF_CE
-    CSV_PATH = os.path.join('datasets', 'regioes_municipios_modulos_fiscais_ceara.csv')
+    CSV_PATH = os.path.join(settings.DATASETS_DIR, 'regioes_municipios_modulos_fiscais_ceara.csv')
     
     if not should_import_data(TABLE_NAME):
         return {"status": "skipped", "reason": "Dados recentes existem"}
@@ -694,7 +694,7 @@ def import_regioes_adm():
 def import_reservatorios():
     """Importa dados de reservatórios do Ceará"""
     TABLE_NAME = settings.TABLE_DADOS_RESERVATORIOS
-    CSV_PATH = os.path.join('datasets', 'reservatorios_ceara.csv')
+    CSV_PATH = os.path.join(settings.DATASETS_DIR, 'reservatorios_ceara.csv')
     
     if not should_import_data(TABLE_NAME):
         return {"status": "skipped", "reason": "Dados recentes existem"}
@@ -852,7 +852,7 @@ def import_reservatorios():
 def import_malha_fundiaria():
     """Importa dados da malha fundiária do Ceará"""
     TABLE_NAME = settings.TABLE_DADOS_FUNDIARIOS
-    CSV_PATH = os.path.join('datasets', 'malha_fundiaria_ceara.csv')
+    CSV_PATH = os.path.join(settings.DATASETS_DIR, 'malha_fundiaria_ceara.csv')
     
     if not should_import_data(TABLE_NAME):
         return {"status": "skipped", "reason": "Dados recentes existem"}

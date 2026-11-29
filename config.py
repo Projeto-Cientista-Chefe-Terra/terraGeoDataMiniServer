@@ -30,7 +30,10 @@ class Settings(BaseSettings):
     TABLE_RA_MUNICIPIOS_MF_CE: str = "regioes_administrativas_municipios_malha_fundiaria_ceara"
     # Registro das cargas concluídas (usado por /versao_dados)
     TABLE_CARGAS: str = "carga_dados"
-    
+    # Pasta dos CSVs que o importer_all.py carrega. Para os dados sintéticos, veja
+    # scripts/gerar_dados_sinteticos.py.
+    DATASETS_DIR: str = "datasets"
+
     # Token de acesso à GeoAPI
     TOKEN_GEOAPI: str = ""
     

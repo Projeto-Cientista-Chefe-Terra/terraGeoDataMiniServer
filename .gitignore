@@ -141,7 +141,7 @@ __pycache__/
 # Data
 data/
 dataset/
-datasets/
+datasets/*
 *.csv
 *.zip
 *.sqlite
@@ -170,3 +170,11 @@ para_averiguacao/
  .idea/
  .claude/
 
+
+
+# CSVs públicos de datasets/, usados pelo scripts/gerar_dados_sinteticos.py. Os outros
+# têm dados pessoais (malha fundiária) ou passam de 100 MB (reservatórios).
+!datasets/municipios_ceara.csv
+!datasets/regioes_municipios_modulos_fiscais_ceara.csv
+!datasets/assentamentos_ceara.csv
+datasets_sinteticos/

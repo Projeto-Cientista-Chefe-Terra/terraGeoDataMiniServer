@@ -1,0 +1,185 @@
+regiao_administrativa,nome_municipio,modulo_fiscal
+CARIRI,abaiara,45.0
+CARIRI,altaneira,50.0
+CARIRI,antonina_do_norte,50.0
+CARIRI,araripe,65.0
+CARIRI,assare,50.0
+CARIRI,aurora,45.0
+CARIRI,barbalha,26.0
+CARIRI,barro,45.0
+CARIRI,brejo_santo,45.0
+CARIRI,campos_sales,70.0
+CARIRI,caririacu,45.0
+CARIRI,crato,26.0
+CARIRI,farias_brito,50.0
+CARIRI,granjeiro,45.0
+CARIRI,jardim,26.0
+CARIRI,jati,45.0
+CARIRI,juazeiro_do_norte,26.0
+CARIRI,lavras_da_mangabeira,40.0
+CARIRI,mauriti,45.0
+CARIRI,milagres,45.0
+CARIRI,missao_velha,26.0
+CARIRI,nova_olinda,55.0
+CARIRI,penaforte,45.0
+CARIRI,porteiras,45.0
+CARIRI,potengi,60.0
+CARIRI,salitre,70.0
+CARIRI,santana_do_cariri,55.0
+CARIRI,tarrafas,50.0
+CARIRI,varzea_alegre,50.0
+CENTRO SUL,acopiara,40.0
+CENTRO SUL,baixio,40.0
+CENTRO SUL,carius,40.0
+CENTRO SUL,catarina,90.0
+CENTRO SUL,cedro,40.0
+CENTRO SUL,ico,40.0
+CENTRO SUL,iguatu,40.0
+CENTRO SUL,ipaumirim,40.0
+CENTRO SUL,jucas,40.0
+CENTRO SUL,oros,40.0
+CENTRO SUL,quixelo,40.0
+CENTRO SUL,saboeiro,90.0
+CENTRO SUL,umari,40.0
+GRANDE FORTALEZA,aquiraz,10.0
+GRANDE FORTALEZA,cascavel,28.0
+GRANDE FORTALEZA,caucaia,15.0
+GRANDE FORTALEZA,chorozinho,16.0
+GRANDE FORTALEZA,eusebio,10.0
+GRANDE FORTALEZA,fortaleza,5.0
+GRANDE FORTALEZA,guaiuba,15.0
+GRANDE FORTALEZA,horizonte,16.0
+GRANDE FORTALEZA,itaitinga,15.0
+GRANDE FORTALEZA,maracanau,15.0
+GRANDE FORTALEZA,maranguape,15.0
+GRANDE FORTALEZA,pacajus,16.0
+GRANDE FORTALEZA,pacatuba,15.0
+GRANDE FORTALEZA,paraipaba,45.0
+GRANDE FORTALEZA,paracuru,45.0
+GRANDE FORTALEZA,pindoretama,28.0
+GRANDE FORTALEZA,sao_goncalo_do_amarante,50.0
+GRANDE FORTALEZA,sao_luis_do_curu,50.0
+GRANDE FORTALEZA,trairi,50.0
+LITORAL LESTE,aracati,45.0
+LITORAL LESTE,beberibe,28.0
+LITORAL LESTE,fortim,45.0
+LITORAL LESTE,icapui,45.0
+LITORAL LESTE,itaicaba,55.0
+LITORAL LESTE,jaguaruana,55.0
+LITORAL NORTE,acarau,55.0
+LITORAL NORTE,barroquinha,55.0
+LITORAL NORTE,bela_cruz,40.0
+LITORAL NORTE,camocim,55.0
+LITORAL NORTE,chaval,55.0
+LITORAL NORTE,cruz,55.0
+LITORAL NORTE,granja,55.0
+LITORAL NORTE,itarema,55.0
+LITORAL NORTE,jijoca_de_jericoacoara,55.0
+LITORAL NORTE,marco,55.0
+LITORAL NORTE,martinopole,55.0
+LITORAL NORTE,morrinhos,65.0
+LITORAL NORTE,uruoca,65.0
+LITORAL OESTE - VALE DO CURU,amontada,50.0
+LITORAL OESTE - VALE DO CURU,apuiares,50.0
+LITORAL OESTE - VALE DO CURU,general_sampaio,50.0
+LITORAL OESTE - VALE DO CURU,iraucuba,55.0
+LITORAL OESTE - VALE DO CURU,itapaje,45.0
+LITORAL OESTE - VALE DO CURU,itapipoca,50.0
+LITORAL OESTE - VALE DO CURU,miraima,50.0
+LITORAL OESTE - VALE DO CURU,pentecoste,50.0
+LITORAL OESTE - VALE DO CURU,tejucuoca,45.0
+LITORAL OESTE - VALE DO CURU,tururu,35.0
+LITORAL OESTE - VALE DO CURU,umirim,35.0
+LITORAL OESTE - VALE DO CURU,uruburetama,35.0
+MACIÇO DO BATURITÉ,acarape,35.0
+MACIÇO DO BATURITÉ,aracoiaba,40.0
+MACIÇO DO BATURITÉ,aratuba,20.0
+MACIÇO DO BATURITÉ,barreira,35.0
+MACIÇO DO BATURITÉ,baturite,40.0
+MACIÇO DO BATURITÉ,capistrano,45.0
+MACIÇO DO BATURITÉ,guaramiranga,20.0
+MACIÇO DO BATURITÉ,itapiuna,45.0
+MACIÇO DO BATURITÉ,mulungu,20.0
+MACIÇO DO BATURITÉ,ocara,40.0
+MACIÇO DO BATURITÉ,pacoti,20.0
+MACIÇO DO BATURITÉ,palmacia,20.0
+MACIÇO DO BATURITÉ,redencao,35.0
+SERRA DA IBIAPABA,carnaubal,50.0
+SERRA DA IBIAPABA,croata,45.0
+SERRA DA IBIAPABA,guaraciaba_do_norte,45.0
+SERRA DA IBIAPABA,ibiapina,45.0
+SERRA DA IBIAPABA,ipu,50.0
+SERRA DA IBIAPABA,sao_benedito,40.0
+SERRA DA IBIAPABA,tiangua,45.0
+SERRA DA IBIAPABA,ubajara,50.0
+SERRA DA IBIAPABA,vicosa_do_ceara,50.0
+SERTÃO CENTRAL,banabuiu,50.0
+SERTÃO CENTRAL,choro,50.0
+SERTÃO CENTRAL,deputado_irapuan_pinheiro,55.0
+SERTÃO CENTRAL,ibaretama,50.0
+SERTÃO CENTRAL,ibicuitinga,55.0
+SERTÃO CENTRAL,milha,55.0
+SERTÃO CENTRAL,mombaca,40.0
+SERTÃO CENTRAL,pedra_branca,50.0
+SERTÃO CENTRAL,piquet_carneiro,50.0
+SERTÃO CENTRAL,quixada,50.0
+SERTÃO CENTRAL,quixeramobim,50.0
+SERTÃO CENTRAL,senador_pompeu,50.0
+SERTÃO CENTRAL,solonopole,55.0
+SERTÃO DE CANINDÉ,boa_viagem,50.0
+SERTÃO DE CANINDÉ,caninde,50.0
+SERTÃO DE CANINDÉ,caridade,50.0
+SERTÃO DE CANINDÉ,itatira,50.0
+SERTÃO DE CANINDÉ,madalena,50.0
+SERTÃO DE CANINDÉ,paramoti,50.0
+SERTÃO DE SOBRAL,alcantaras,40.0
+SERTÃO DE SOBRAL,carire,55.0
+SERTÃO DE SOBRAL,coreau,55.0
+SERTÃO DE SOBRAL,forquilha,50.0
+SERTÃO DE SOBRAL,frecheirinha,50.0
+SERTÃO DE SOBRAL,graca,40.0
+SERTÃO DE SOBRAL,groairas,55.0
+SERTÃO DE SOBRAL,massape,50.0
+SERTÃO DE SOBRAL,meruoca,40.0
+SERTÃO DE SOBRAL,moraujo,55.0
+SERTÃO DE SOBRAL,mucambo,55.0
+SERTÃO DE SOBRAL,pacuja,55.0
+SERTÃO DE SOBRAL,pires_ferreira,50.0
+SERTÃO DE SOBRAL,reriutaba,55.0
+SERTÃO DE SOBRAL,santana_do_acarau,65.0
+SERTÃO DE SOBRAL,senador_sa,65.0
+SERTÃO DE SOBRAL,sobral,50.0
+SERTÃO DE SOBRAL,varjota,55.0
+SERTÃO DE CRATEÚS,ararenda,70.0
+SERTÃO DE CRATEÚS,catunda,55.0
+SERTÃO DE CRATEÚS,crateus,80.0
+SERTÃO DE CRATEÚS,hidrolandia,50.0
+SERTÃO DE CRATEÚS,independencia,80.0
+SERTÃO DE CRATEÚS,ipaporanga,70.0
+SERTÃO DE CRATEÚS,ipueiras,70.0
+SERTÃO DE CRATEÚS,monsenhor_tabosa,80.0
+SERTÃO DE CRATEÚS,nova_russas,70.0
+SERTÃO DE CRATEÚS,novo_oriente,80.0
+SERTÃO DE CRATEÚS,poranga,70.0
+SERTÃO DE CRATEÚS,santa_quiteria,55.0
+SERTÃO DE CRATEÚS,tamboril,80.0
+SERTÃO DOS INHAMUNS,aiuaba,90.0
+SERTÃO DOS INHAMUNS,arneiroz,90.0
+SERTÃO DOS INHAMUNS,parambu,90.0
+SERTÃO DOS INHAMUNS,quiterianopolis,80.0
+SERTÃO DOS INHAMUNS,taua,90.0
+VALE DO JAGUARIBE,alto_santo,55.0
+VALE DO JAGUARIBE,erere,55.0
+VALE DO JAGUARIBE,iracema,60.0
+VALE DO JAGUARIBE,jaguaretama,55.0
+VALE DO JAGUARIBE,jaguaribara,55.0
+VALE DO JAGUARIBE,jaguaribe,55.0
+VALE DO JAGUARIBE,limoeiro_do_norte,55.0
+VALE DO JAGUARIBE,morada_nova,55.0
+VALE DO JAGUARIBE,palhano,55.0
+VALE DO JAGUARIBE,pereiro,55.0
+VALE DO JAGUARIBE,potiretama,60.0
+VALE DO JAGUARIBE,quixere,55.0
+VALE DO JAGUARIBE,russas,55.0
+VALE DO JAGUARIBE,sao_joao_do_jaguaribe,55.0
+VALE DO JAGUARIBE,tabuleiro_do_norte,55.0
