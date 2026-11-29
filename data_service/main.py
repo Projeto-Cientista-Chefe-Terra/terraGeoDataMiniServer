@@ -74,7 +74,7 @@ async def lifespan(app: FastAPI):
 # ==================== App FastAPI ====================
 app = FastAPI(
     title="terraGeoDataMiniServer",
-    version="1.2.0",
+    version="1.3.0",
     lifespan=lifespan
 )
 app.add_middleware(
