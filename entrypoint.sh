@@ -27,10 +27,8 @@ else
     echo "▶ Importação na inicialização desativada."
 fi
 
-if [ -d "datasets" ]; then
-    echo "▶ Removendo pasta 'datasets'..."
-    rm -rf datasets
-fi
+# Desde a 1.3.0 a imagem não traz datasets/: os CSVs chegam por volume montado
+# (de preferência somente leitura) e não podem ser apagados daqui.
 
 echo "🚀  Iniciando Gunicorn..."
 exec gunicorn data_service.main:app \
