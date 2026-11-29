@@ -949,7 +949,7 @@ def import_malha_fundiaria():
                         "nome_municipio": nm,
                         "nome_proprietario": sanitize_str(row.get("nome_proprietario")),
                         "imovel": sanitize_str(row.get("imovel")),
-                        "nome_distrito": sanitize_str(row.get("nome_distroit")),
+                        "nome_distrito": sanitize_str(row.get("nome_distrito")),
                         "codigo_distrito": parse_float(row.get("codigo_distrito")),
                         "ponto_de_referencia": sanitize_str(row.get("ponto_de_referencia")),
                         "data_criacao_lote": parse_timestamp(row.get("data_criacao_lote")),
